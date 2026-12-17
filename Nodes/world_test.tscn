@@ -9,9 +9,17 @@ script = ExtResource("1_56bbf")
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=603592831]
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=460436221]
-polygon = PackedVector2Array(0, 0, 0, 360, 640, 360, 640, 0, 616, 0, 616, 128, 512, 128, 512, 144, 616, 144, 616, 224, 472, 320, 320, 320, 320, 192, 256, 192, 256, 320, 192, 320, 192, 128, 128, 128, 128, 320, 64, 320, 64, 256, 96, 256, 96, 240, 64, 240, 64, 160, 96, 160, 96, 144, 64, 144, 64, 0)
+position = Vector2(296.23785, 237.7234)
+polygon = PackedVector2Array(-296.23785, -237.7234, -296.23785, 122.276596, 343.76215, 122.276596, 343.76215, -237.7234, 319.76215, -237.7234, 319.76215, -109.723404, 215.76215, -109.723404, 215.76215, -93.723404, 319.76215, -93.723404, 319.76215, -13.723404, 175.76215, 82.276596, 23.762146, 82.276596, 23.762146, -45.723404, -40.237854, -45.723404, -40.237854, 82.276596, -104.237854, 82.276596, -104.237854, -109.723404, -168.23785, -109.723404, -168.23785, 82.276596, -232.23785, 82.276596, -232.23785, 18.276596, -200.23785, 18.276596, -200.23785, 2.276596, -232.23785, 2.276596, -232.23785, -77.723404, -200.23785, -77.723404, -200.23785, -93.723404, -232.23785, -93.723404, -232.23785, -237.7234)
 
 [node name="Polygon2D" type="Polygon2D" parent="StaticBody2D/CollisionPolygon2D" unique_id=99696978]
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1147734571]
+position = Vector2(-336.00003, 0)
+scale = Vector2(1.5937499, 0.99999964)
+polygon = PackedVector2Array(352, 256, 448, 256, 448, 272, 352, 272)
+
+[node name="Polygon2D" type="Polygon2D" parent="StaticBody2D/CollisionPolygon2D2" unique_id=1432417477]
 
 [node name="CharacterBody2D" parent="." unique_id=1694022445 instance=ExtResource("2_lthof")]
 position = Vector2(136, 80)
