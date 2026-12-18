@@ -5,7 +5,7 @@ const SPEED = 100.0
 const JUMP_VELOCITY = -450.0
 const BOOST = 3
 const ACCELERATION = 200
-const FRICTION = 500
+const FRICTION = 1000
 
 func _physics_process(delta: float):
 	apply_gavity(delta)
@@ -21,8 +21,16 @@ func apply_gavity(delta):
 
 func is_jumping():
 	if is_on_floor():
-		if Input.is_action_just_pressed("ui_accept"):
+		var jump = 2
+		if jump == 2 and Input.is_action_just_pressed("ui_accept"):
+			jump -= 1
 			velocity.y = JUMP_VELOCITY
+			print(jump)
+			if Input.is_action_just_pressed("ui_accept") and jump == 1 and velocity.y < JUMP_VELOCITY / 2:
+				jump -= 1
+				velocity.y = JUMP_VELOCITY
+				print(jump)
+
 	else:
 		if Input.is_action_just_released("ui_accept") and velocity.y < JUMP_VELOCITY / 2:
 			velocity.y = JUMP_VELOCITY / 2 

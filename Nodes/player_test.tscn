@@ -174,7 +174,7 @@ animations = [{
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1694022445]
 floor_constant_speed = true
-floor_snap_length = 2.5
+floor_snap_length = 11.0
 script = ExtResource("1_xl2wi")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1064378982]
