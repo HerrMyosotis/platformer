@@ -5,7 +5,7 @@ const SPEED = 100.0
 const JUMP_VELOCITY = -450.0
 const BOOST = 3
 const ACCELERATION = 200
-const FRICTION = 250
+const FRICTION = 1000
 
 @onready var animation = $AnimatedSprite2D
 
@@ -72,5 +72,10 @@ func animation_input(m_input):
 		animation.play("hop")
 
 func animation_jump():
-	if not is_on_floor():
-		animation.play("jump")
+	if is_on_floor():
+		if Input.is_action_just_pressed("ui_accept"):
+			animation.play("jump")
+	else:
+		if Input.is_action_just_released("ui_accept") and velocity.y < JUMP_VELOCITY / 2:
+			animation.play("fall")
+	
