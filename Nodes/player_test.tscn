@@ -180,8 +180,9 @@ script = ExtResource("1_xl2wi")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1064378982]
 position = Vector2(1, -15)
 sprite_frames = SubResource("SpriteFrames_e0b2u")
-animation = &"hop"
-frame_progress = 0.41543627
+animation = &"jump"
+frame = 2
+frame_progress = 0.58046013
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=656091400]
 position = Vector2(0, -10)
